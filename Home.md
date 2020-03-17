@@ -10,5 +10,5 @@ Bill of materials:
 Two motors,
 1-4 distance sensors,
 Arduino,
-3 buttons,
+3 buttons and a
 Vibration sensor
