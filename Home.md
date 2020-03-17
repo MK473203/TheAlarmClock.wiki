@@ -7,8 +7,8 @@ Before the tank design we considered a car-like robot that had four wheels but t
 ![Original sketch](https://cdn.discordapp.com/attachments/689387675878424650/689406086985678881/IMG_20200317_113319.jpg)
 
 Bill of materials:
-Two motors
-1-4 distance sensors
-Arduino
-3 buttons
+Two motors,
+1-4 distance sensors,
+Arduino,
+3 buttons,
 Vibration sensor
