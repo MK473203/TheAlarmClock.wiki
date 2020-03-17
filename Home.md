@@ -4,4 +4,4 @@ An alarm clock that runs away from the owner and stops when shook. The alarm clo
 
 Before the tank design we considered a car-like robot that had four wheels but the rotation of the wheels would've been too hard to implement. We also considered a two-wheeled option but we felt like the tank was more unique and stable.
 
-![](https://media.discordapp.net/attachments/689387675878424650/689404697148522576/IMG_20200317_112744.jpg?width=771&height=434)
+![Original sketch](https://cdn.discordapp.com/attachments/689387675878424650/689406086985678881/IMG_20200317_113319.jpg)
