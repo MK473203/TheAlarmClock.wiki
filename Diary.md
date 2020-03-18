@@ -10,4 +10,4 @@ Jouni: Added a LCD-screen to the arduino.
 
 Anssi: Wrote the documentation.
 
-https://sxcu.net/U4YZZd.png
+![](https://sxcu.net/U4YZZd.png)
