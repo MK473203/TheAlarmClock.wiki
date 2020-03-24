@@ -13,4 +13,4 @@ Anssi: Wrote the documentation.
 ![](https://sxcu.net/U4YZZd.png)
 
 Week 2:
-We designed the box for the alarm clock. Now we're waiting if we could get an Arduino mega for our project.
+We designed the box for the alarm clock. Now we're waiting if we could get an Arduino mega for our project. Also waiting for the components so we could fully get to work on our alarm clock.
