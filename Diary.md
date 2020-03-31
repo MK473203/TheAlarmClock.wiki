@@ -16,4 +16,4 @@ Week 2:
 We designed the box for the alarm clock. Now we're waiting if we could get an Arduino mega for our project. Also waiting for the components so we could fully get to work on our alarm clock.
 
 Week 3:
-We finished the CAD design and the Arduino code. Now the Arduino code simulation works perfectly and the two Arduinos are connected.
+We finished the CAD design and the Arduino code. Now the Arduino code simulation works perfectly and the two Arduinos are connected. We also held the midterm presentation.
