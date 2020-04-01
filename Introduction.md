@@ -1,6 +1,6 @@
 Welcome to the TheAlarmClock wiki!
 
-An alarm clock that runs away from the owner and stops when shook. The alarm clock is designed to look like a miniature tank and features a sensor on the front that detects objects and terrain in front of it. The alarm clock stops before hitting a wall.
+An alarm clock that runs away from the owner and stops when a button is pressed. The alarm clock is designed to look like a miniature tank and features a sensor on the front that detects objects and terrain in front of it. The alarm clock stops before hitting a wall.
 
 Before the tank design we considered a car-like robot that had four wheels but the rotation of the wheels would've been too hard to implement. We also considered a two-wheeled option but we felt like the tank was more unique and stable.
 
