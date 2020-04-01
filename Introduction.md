@@ -7,10 +7,11 @@ Before the tank design we considered a car-like robot that had four wheels but t
 ![Original sketch](https://cdn.discordapp.com/attachments/689387675878424650/689406086985678881/IMG_20200317_113319.jpg)
 
 Bill of materials:
-2 motors,
-1 distance sensors,
+2 DC motors,
+1 L293D DC motor controller,
+1 distance sensor,
 2 Arduino Unos,
 1 LCD Screen,
 1 piezo buzzer,
 3 buttons and a
-Vibration sensor
+Vibration sensor.
