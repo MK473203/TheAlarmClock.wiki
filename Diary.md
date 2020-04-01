@@ -17,3 +17,8 @@ We designed the box for the alarm clock. Now we're waiting if we could get an Ar
 
 Week 3:
 We finished the CAD design and the Arduino code. Now the Arduino code simulation works perfectly and the two Arduinos are connected. We also held the midterm presentation.
+Midterm presentation feedback we received:
+- The track might be hard to implement since no one has done it perfectly yet and there's no good reference point.
+- We have a lot of functions and when doing the project we should get one functionality working first before moving onto the next one.
+- The project is doable with two Arduino unos.
+- If we do the project this pace we'll have it ready by the deadline.
