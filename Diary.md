@@ -24,4 +24,6 @@ Midterm presentation feedback we received:
 - The project is doable with two Arduino unos.
 - If we do the project at this pace we'll have it ready by the deadline.
 
+A 3D-design of the wheel:
+
 ![3D-design of the wheel](https://media.discordapp.net/attachments/689387675878424650/694831134307254282/unknown.png?width=770&height=615)
