@@ -22,4 +22,6 @@ Midterm presentation feedback we received:
 - The track might be hard to implement since no one has done it perfectly yet and there's no good reference point.
 - We have a lot of functions and when doing the project we should get one functionality working first before moving onto the next one.
 - The project is doable with two Arduino unos.
-- If we do the project this pace we'll have it ready by the deadline.
+- If we do the project at this pace we'll have it ready by the deadline.
+
+![3D-design of the wheel](https://media.discordapp.net/attachments/689387675878424650/694831134307254282/unknown.png?width=770&height=615)
