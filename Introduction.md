@@ -14,3 +14,5 @@ Bill of materials:
 - 1 LCD Screen
 - 1 piezo buzzer
 - 3 buttons
+- 9V battery
+- 1x220 ohm, 3x10 Kohm and 1x1 kohm resistors
