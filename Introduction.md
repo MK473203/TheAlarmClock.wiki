@@ -12,6 +12,5 @@ Bill of materials:
 1 distance sensor,
 2 Arduino Unos,
 1 LCD Screen,
-1 piezo buzzer,
-3 buttons and a
-Vibration sensor.
+1 piezo buzzer and
+3 buttons
