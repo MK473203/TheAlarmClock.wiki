@@ -15,4 +15,4 @@ Bill of materials:
 - 1 piezo buzzer
 - 3 buttons
 - 9V battery
-- 1x220 ohm, 3x10 Kohm and 1x1 kohm resistors
+- 1x220 Ω, 3x10 KΩ and 1x1 kΩ resistors
