@@ -27,3 +27,12 @@ Midterm presentation feedback we received:
 A 3D-design of the wheel:
 
 ![3D-design of the wheel](https://media.discordapp.net/attachments/689387675878424650/694831134307254282/unknown.png?width=770&height=615)
+
+Week 4:
+We did a cardboard prototype of our alarm clock. Fixed the Tinkercad and added comments to the code. We also finalised the design for our box thats going to be laser cut and moved the diary to the course's diary blog.
+
+A picture of our cardboard prototype:
+![](https://cdn.discordapp.com/attachments/689387675878424650/697341488803217419/paper_prototype.jpg)
+
+A screenshot of our finalised Tinkercad simulation:
+![](https://cdn.discordapp.com/attachments/689387675878424650/697345547555700736/Screenshot_79.png)
