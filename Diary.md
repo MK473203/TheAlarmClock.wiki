@@ -36,3 +36,6 @@ A picture of our cardboard prototype:
 
 A screenshot of our finalised Tinkercad simulation:
 ![](https://cdn.discordapp.com/attachments/689387675878424650/697345547555700736/Screenshot_79.png)
+
+A 3D design of our project: 
+![](https://cdn.discordapp.com/attachments/689387675878424650/697346876399288410/unknown.png)
