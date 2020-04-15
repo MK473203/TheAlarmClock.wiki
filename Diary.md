@@ -39,3 +39,6 @@ A screenshot of our finalised Tinkercad simulation:
 
 A 3D design of our project: 
 ![](https://cdn.discordapp.com/attachments/689387675878424650/697346876399288410/unknown.png)
+¨
+Week 5:
+We had a pretty quiet week. We're currently waiting for more instructions on the project. We polished our Arduino code and fixed up other minor stuff on the project.
