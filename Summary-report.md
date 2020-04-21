@@ -2,6 +2,7 @@ Summary report
 
 Wrap up:
 The project was fun to do. Our vision of the project changed a little from the original but the fundamental idea stayed the same. The project wasn't too demanding.
+
 Lesson learned:
 We learned to cooperate in teams and the use of different software used in the project. The project wasn't too demanding. We learned to use time efficiently and we split up the work for different weeks.
 
