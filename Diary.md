@@ -49,3 +49,6 @@ We started working on our final presentation and our summary report. We also mad
 
 A picture of the 3D-model:
 ![](https://cdn.discordapp.com/attachments/689387675878424650/701743874468610138/3d.png)
+
+A 3D-animation of our project:
+![](https://cdn.discordapp.com/attachments/689387675878424650/702087239731249252/animaatio.gif)
