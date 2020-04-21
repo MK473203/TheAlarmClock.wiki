@@ -1,5 +1,3 @@
-Summary report
-
 Wrap up:
 The project was fun to do. Our vision of the project changed a little from the original but the fundamental idea stayed the same. The project wasn't too demanding.
 
