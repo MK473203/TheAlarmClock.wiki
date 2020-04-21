@@ -43,3 +43,8 @@ A 3D design of our project: 
 
 Week 5:
 We had a pretty quiet week. We're currently waiting for more instructions on the project. We polished our Arduino code and fixed up other minor stuff on the project.
+
+Week 6:
+We started working on our final presentation. We also made a new, more accurate 3D-model of our project that.
+
+![](https://cdn.discordapp.com/attachments/689387675878424650/701743874468610138/3d.png)
